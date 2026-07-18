@@ -9,3 +9,9 @@ This repo exists so you can practice the full loop: make a change, open a pull r
 ## Getting started
 
 There's nothing to install — this is just a sandbox for practicing git and GitHub.
+
+## Contributing
+
+1. Create a branch for your change.
+2. Make a small, focused edit.
+3. Open a pull request describing what changed and why.
